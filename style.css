@@ -1,0 +1,7 @@
+body { font-family: system-ui, Arial, sans-serif; margin: 0; background: #0b0b0f; color: #eaeaf2; }
+.container { max-width: 720px; margin: 40px auto; padding: 20px; }
+textarea { width: 100%; min-height: 280px; padding: 12px; font-size: 16px; border-radius: 12px; border: 1px solid #2a2a35; background: #14141c; color: #eaeaf2; }
+.row { display: flex; gap: 10px; margin-top: 12px; }
+button { padding: 10px 14px; border-radius: 10px; border: 1px solid #2a2a35; background: #1d1d28; color: #eaeaf2; cursor: pointer; }
+button:hover { background: #252536; }
+.hint { opacity: 0.8; margin-top: 12px; }
